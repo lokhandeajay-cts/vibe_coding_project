@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - The Vibe Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">The Vibe Cafe</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link active">Order Online</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <h1>Place Your Order</h1>
+        <div class="order-container">
+            <section class="order-menu">
+                <h2>Select Items</h2>
+                <div id="menu-items-container">
+                    <!-- Menu items will be dynamically inserted here by JS -->
+                </div>
+            </section>
+            <section class="order-bill">
+                <h2>Your Bill</h2>
+                <div id="bill-items">
+                    <p>Your order is empty.</p>
+                </div>
+                <hr>
+                <div class="bill-summary">
+                    <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                    <p>Tax (10%): <span id="tax">$0.00</span></p>
+                    <h3>Total: <span id="total">$0.00</span></h3>
+                </div>
+                <div class="bill-actions">
+                    <button id="place-order-btn" class="btn">Place Order</button>
+                    <button id="clear-order-btn" class="btn btn-secondary">Clear Order</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>The Vibe Cafe</h4>
+                <p>123 Coffee Lane<br>Aromaville, CA 90210</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order Online</a>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 The Vibe Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="modal-overlay">
+        <div class="modal-content">
+            <p id="modal-message">Are you sure?</p>
+            <div class="modal-actions">
+                <button id="modal-confirm-btn" class="btn">Confirm</button>
+                <button id="modal-cancel-btn" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
